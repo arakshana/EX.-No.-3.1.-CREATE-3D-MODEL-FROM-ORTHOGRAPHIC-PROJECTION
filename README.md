@@ -1,6 +1,6 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
 ## DATE:18.11.26
-
+## RAKSHANA A
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -42,7 +42,8 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 <img width="1600" height="789" alt="exp-3 1" src="https://github.com/user-attachments/assets/f839485d-3b7a-491a-a6ab-b530a735ac4a" />
-[EX 03.1 (1) (1).pdf](https://github.com/user-attachments/files/35578822/EX.03.1.1.1.pdf)
+<img width="1146" height="812" alt="EX-3 1 EDM" src="https://github.com/user-attachments/assets/968eed5d-24c0-46c7-a287-b461409d4d19" />
+
 
 
 ## RESULT:
